@@ -1,0 +1,26 @@
+[
+  [
+    {
+      "id": "Country",
+      "flour": "Wheat"
+    },
+    {
+      "id": "Daily",
+      "flour": "Wheat"
+    },
+    {
+      "id": "Little",
+      "flour": "Rye"
+    }
+  ],
+  [
+    {
+      "id": "Daily",
+      "grams": 500
+    },
+    {
+      "id": "Country",
+      "grams": 700
+    }
+  ]
+]
