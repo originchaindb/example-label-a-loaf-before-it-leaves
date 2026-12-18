@@ -1,6 +1,6 @@
 # Label a loaf before it leaves
 
-**Bakery** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2901) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#label-a-loaf-before-it-leaves)
+**Bakery** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2901)
 
 **Which loaves use wheat?** The baker wants to print shelf cards before opening. A list of weights alone would leave you guessing which recipe each loaf uses.
 
